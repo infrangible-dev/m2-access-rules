@@ -1,0 +1,22 @@
+{
+    "infrangible_access_rule": {
+        "column": {
+            "rule_id": true,
+            "name": true,
+            "website_id": true,
+            "type": true,
+            "pages": true,
+            "pattern": true,
+            "customers": true,
+            "customer_group_ids": true,
+            "active": true
+        },
+        "index": {
+            "INFRANGIBLE_ACCESS_RULE_WEBSITE_ID_ACTIVE": true
+        },
+        "constraint": {
+            "PRIMARY": true,
+            "INFRANGIBLE_ACCESS_RULE_WEBSITE_ID_STORE_WEBSITE_WEBSITE_ID": true
+        }
+    }
+}

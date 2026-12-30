@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="Infrangible_AccessRules::infrangible_accessrules" translate="title" title="Access Rules" module="Infrangible_AccessRules" sortOrder="830" resource="Infrangible_AccessRules::infrangible_accessrules" parent="Infrangible_Foundation::menu"/>
+        <add id="Infrangible_AccessRules::infrangible_accessrules_rules" translate="title" title="Rules" module="Infrangible_AccessRules" sortOrder="10" resource="Infrangible_AccessRules::infrangible_accessrules" action="infrangible_accessrules/rule/index" parent="Infrangible_AccessRules::infrangible_accessrules"/>
+    </menu>
+</config>

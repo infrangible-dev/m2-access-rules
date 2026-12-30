@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="infrangible_accessrules" translate="label" type="text" sortOrder="830" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Access Rules</label>
+            <tab>infrangible</tab>
+            <resource>Infrangible_AccessRules::config_infrangible_accessrules</resource>
+            <group id="general" translate="label comment" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General</label>
+                <comment>The rules are under Infrangible Solutions > Access Rules.</comment>
+                <field id="allow_registration" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Allow Registration</label>
+                    <comment>New customers can create an account even if all pages are restricted.</comment>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="restrict_graphql" translate="label comment" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Require Login for GraphQL</label>
+                    <comment>The rules do not apply to GraphQL, which also returns products and prices to guests. Do not enable this if the shop front or an app uses GraphQL for guests.</comment>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
