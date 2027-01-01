@@ -63,6 +63,10 @@ Stores > Configuration > Infrangible Solutions > Access Rules, per store view.
 | Allow Registration        | Yes     | new customers can create an account even if all pages are restricted     |
 | Require Login for GraphQL | No      | GraphQL requests without the token of a customer are refused             |
 
+## Hyvä
+
+Hyvä themes are supported without another module.
+
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.6 or newer
